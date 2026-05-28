@@ -1,0 +1,84 @@
+{
+  "created_at": "2026-05-28",
+  "token_estimation_method": {
+    "note": "Approximate Chinese-token equivalent estimate; not exact tokenizer output.",
+    "low": "CJK chars * 0.75 + non-CJK non-space chars * 0.25 + ASCII-word groups * 0.25",
+    "mid": "CJK chars * 0.95 + non-CJK non-space chars * 0.35 + ASCII-word groups * 0.50",
+    "high": "CJK chars * 1.15 + non-CJK non-space chars * 0.60 + ASCII-word groups * 0.90"
+  },
+  "public_candidate_official_statutes": {
+    "bytes": 2875166,
+    "lines": 3155,
+    "valid_json": 3155,
+    "invalid_json": 0,
+    "empty_text": 0,
+    "unique_texts": 3155,
+    "duplicate_texts": 0,
+    "chars": 463235,
+    "cjk": 407267,
+    "ascii_words": 530,
+    "nonspace": 448082,
+    "token_estimate": [
+      315786,
+      401453,
+      493323
+    ]
+  },
+  "uploaded_legal_v2_reference_full": {
+    "bytes": 6846397,
+    "lines": 4643,
+    "valid_json": 4643,
+    "invalid_json": 0,
+    "empty_text": 0,
+    "unique_texts": 4643,
+    "duplicate_texts": 0,
+    "chars": 1875729,
+    "cjk": 1505653,
+    "ascii_words": 28655,
+    "nonspace": 1804399,
+    "token_estimate": [
+      1211090,
+      1549258,
+      1936538
+    ]
+  },
+  "uploaded_pack5_C_reference_full": {
+    "bytes": 111054531,
+    "lines": 25826,
+    "valid_json": 25826,
+    "invalid_json": 0,
+    "empty_text": 0,
+    "unique_texts": 25826,
+    "duplicate_texts": 0,
+    "chars": 38384440,
+    "cjk": 30336246,
+    "ascii_words": 789540,
+    "nonspace": 36655893,
+    "token_estimate": [
+      24529481,
+      31426080,
+      39389057
+    ]
+  },
+  "combined_uploaded_full_reference": {
+    "note": "Simple sum of standalone pack5_C and full legal v2 reference; not a pure legal corpus and not rights-cleared.",
+    "lines": 30469,
+    "chars": 40260169,
+    "cjk": 31841899,
+    "token_estimate": [
+      25740571,
+      32975338,
+      41325595
+    ]
+  },
+  "input_file_hashes_sha256": {
+    "night_cruise_pack5_C_full_dedup(1).jsonl": "1b654fddf3dc929e2ae5953197c8db3902b1699b348c4317419ac6807351e277",
+    "night_cruise_法律训练集_特大号_mega (2)(2).zip": "f5d85cc2de297b1fdde18389a21c89c19ecac9e6b54fbcc9d6255a84038249e5"
+  },
+  "generated_files": {
+    "legal_statutes_official_candidate.jsonl": {
+      "sha256": "eb4eddf5bcd3b34da482553bd3628fa9462d79a253b7e9ef44f7f39f693ff007",
+      "bytes": 2875166
+    }
+  }
+}
